@@ -1,0 +1,33 @@
+data:
+  - data analyst
+  - data scientist
+  - analytics
+  - machine learning
+  - ai
+
+engineering:
+  - engineer
+  - developer
+  - software
+  - backend
+  - frontend
+  - devops
+
+business:
+  - business
+  - consultant
+  - strategy
+  - operations
+
+healthcare:
+  - nurse
+  - doctor
+  - medical
+  - healthcare
+  - clinical
+
+sales:
+  - sales
+  - account
+  - customer
+  - business development

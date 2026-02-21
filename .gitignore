@@ -1,0 +1,29 @@
+# ===== ENV =====
+.venv/
+.env
+
+# ===== DATA / STORAGE =====
+data/
+*.csv
+*.json
+*.parquet
+*.db
+*.duckdb
+
+# ===== OUTPUTS =====
+outputs/
+
+# (Optional) keep only nice artifacts:
+!outputs/figures/
+!outputs/figures/**
+!outputs/tables/
+!outputs/tables/**
+
+# ===== PYTHON JUNK =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ===== IDE / OS =====
+.vscode/
+.DS_Store
